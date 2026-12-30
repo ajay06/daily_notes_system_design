@@ -20,6 +20,8 @@ A cumulative learning archive for Senior / Lead Backend Engineer interviews, fol
 | 12 | [Day 12 — Distributed Rate Limiting: Fixed and Sliding Windows](week-02/day-12-distributed-rate-limiting/README.md) | Reconstructed Markdown |
 | 13 | [Day 13 — Distributed Rate Limiter & Caching Project](week-02/day-13-distributed-rate-limiter-and-caching-project/README.md) | Learning Hub Markdown archive |
 | 14 | [Day 14 — Week 2 Revision & Mock Interview](week-02/day-14-week-2-revision-and-mock-interview/README.md) | Learning Hub Markdown archive |
+| 15 | [Day 15 — SQL vs NoSQL and Database Fundamentals](week-03/day-15-sql-vs-nosql-and-database-fundamentals/README.md) | Full Markdown lesson |
+| 16 | [Day 16 — B+ Trees, Indexing and Query Optimization](week-03/day-16-b-plus-trees-indexing-and-query-optimization/README.md) | Full Markdown lesson |
 
 ## How to use this archive
 
